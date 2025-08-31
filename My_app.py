@@ -49,7 +49,7 @@ def index():
     </html>
     '''
 
-API_KEY = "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"  # Replace with your actual OpenRouter API key
+API_KEY = "Replace with your actual OpenRouter API key"  
 
 @app.route('/api/chat', methods=['POST'])
 def chat():
